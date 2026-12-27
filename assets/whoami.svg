@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b16" />
+      <stop offset="100%" stop-color="#0c1224" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="226" rx="12" fill="url(#termBg)" stroke="#1e293b" stroke-width="2" />
+  <!-- Terminal Title Bar -->
+  <path d="M 2 14 Q 2 2 14 2 L 1186 2 Q 1198 2 1198 14 L 1198 36 L 2 36 Z" fill="#0f172a" />
+  <circle cx="24" cy="19" r="6" fill="#ef4444" />
+  <circle cx="44" cy="19" r="6" fill="#f59e0b" />
+  <circle cx="64" cy="19" r="6" fill="#22c55e" />
+  <text x="600" y="23" text-anchor="middle" font-family="monospace" font-size="13" fill="#94a3b8">
+    karthesh@vcet-cyse: ~/whoami.json
+  </text>
+
+  <!-- Terminal Prompt -->
+  <text x="28" y="64" font-family="monospace" font-size="14" fill="#00f5d4">
+    $ cat /etc/operator/profile.json
+  </text>
+
+  <!-- JSON Content (Two Clean Columns) -->
+  <text x="28" y="94" font-family="monospace" font-size="14" fill="#64748b">{</text>
+
+  <text x="48" y="118" font-family="monospace" font-size="14" fill="#9b5de5">"handle"</text>
+  <text x="165" y="118" font-family="monospace" font-size="14" fill="#cbd5e1">: "mentalistkarthesh",</text>
+
+  <text x="48" y="144" font-family="monospace" font-size="14" fill="#9b5de5">"degree"</text>
+  <text x="165" y="144" font-family="monospace" font-size="14" fill="#cbd5e1">: "B.E. CSE (Cyber Security) — VCET",</text>
+
+  <text x="48" y="170" font-family="monospace" font-size="14" fill="#9b5de5">"focus"</text>
+  <text x="165" y="170" font-family="monospace" font-size="14" fill="#00f5d4">: ["AppSec", "Web Pentesting", "Network Forensics", "Secure Full-Stack"],</text>
+
+  <text x="48" y="196" font-family="monospace" font-size="14" fill="#9b5de5">"status"</text>
+  <text x="165" y="196" font-family="monospace" font-size="14" fill="#a3e635">: "Open to Cyber Security Internships, SOC Analyst &amp; SecDev Roles"</text>
+
+  <text x="28" y="216" font-family="monospace" font-size="14" fill="#64748b">}</text>
+</svg>

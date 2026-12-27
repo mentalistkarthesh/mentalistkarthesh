@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" width="210" height="44">
+  <rect x="1.5" y="1.5" width="207" height="41" rx="8" fill="#050814" stroke="#9b5de5" stroke-width="1.8" />
+  <rect x="16" y="14" width="16" height="16" rx="3" fill="none" stroke="#9b5de5" stroke-width="2" />
+  <text x="24" y="26" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#c084fc">in</text>
+  <text x="44" y="27" font-family="monospace" font-size="14" font-weight="bold" fill="#e2e8f0">
+    LINKEDIN
+  </text>
+</svg>

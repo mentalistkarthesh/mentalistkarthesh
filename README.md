@@ -1,13 +1,23 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Mentalist Karthesh Cyberpunk Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Mentalist Karthesh — Cyber Security Researcher & Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <strong>Cyber Security Researcher &amp; Full-Stack Developer @ VCET (Department of Cyber Security)</strong><br />
-  Crafting secure web portals, real-time systems, and CTF challenges — blending code, security research, and mentalism.
+  <strong>B.E. Cyber Security Student @ VCET &nbsp;|&nbsp; Aspiring Security Engineer &amp; Full-Stack Builder</strong><br />
+  Designing anti-forgery verification portals, proctored coding judges, real-time hospital systems, and CTF challenges.
 </p>
 
 ---
+
+### `>_` Operator Profile (`whoami`)
+
+<p align="center">
+  <img src="./assets/whoami.svg" alt="Operator Profile Terminal" width="100%" />
+</p>
+
+---
+
+### `>_` Core Domains
 
 <p align="center">
   <img src="./assets/card1.svg" alt="Cyber Security & CTF" width="32%" />
@@ -17,22 +27,23 @@
 
 ---
 
-### `>_` Tech &amp; Security Stack
+### `>_` Cyber Security &amp; Engineering Arsenal
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16-050814?style=for-the-badge&logo=nextdotjs&logoColor=00f5d4" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-19-050814?style=for-the-badge&logo=react&logoColor=00f5d4" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-5-050814?style=for-the-badge&logo=typescript&logoColor=38bdf8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-050814?style=for-the-badge&logo=tailwindcss&logoColor=00f5d4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Three.js-WebGL-050814?style=for-the-badge&logo=threedotjs&logoColor=9b5de5" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Node.js-Express-050814?style=for-the-badge&logo=nodedotjs&logoColor=a3e635" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-Security-050814?style=for-the-badge&logo=python&logoColor=00f5d4" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-SQLite-050814?style=for-the-badge&logo=postgresql&logoColor=38bdf8" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Firebase-Cloud-050814?style=for-the-badge&logo=firebase&logoColor=ffca28" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Kotlin-Android-050814?style=for-the-badge&logo=kotlin&logoColor=9b5de5" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Wireshark-Forensics-050814?style=for-the-badge&logo=wireshark&logoColor=00f5d4" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Kali_Linux-CTF-050814?style=for-the-badge&logo=kalilinux&logoColor=38bdf8" alt="Kali Linux" />
+  <img src="./assets/arsenal.svg" alt="Tech and Security Arsenal" width="100%" />
 </p>
+
+---
+
+### `>_` Featured Security &amp; Full-Stack Projects
+
+| Project | Security / Engineering Focus | Stack |
+| :--- | :--- | :--- |
+| [**vcet-certificate-vault**](https://github.com/mentalistkarthesh/vcet-certificate-vault) | PDF certificate parsing, anti-forgery &amp; duplicate detection, role-based faculty audit logs | `Next.js 16` · `TypeScript` · `PGlite/Postgres` · `Vitest` |
+| [**codearena-online-judge**](https://github.com/mentalistkarthesh/codearena-online-judge) | Anti-AI/anti-cheat IDE (tab-switch monitor, paste-block, hidden backend test cases) | `React 19` · `Monaco` · `Judge0` · `Firebase` |
+| [**cyber-placement-assessment-portal**](https://github.com/mentalistkarthesh/cyber-placement-assessment-portal) | JWT `httpOnly` cookie auth, rate-limited login security &amp; 3D CyberCanvas UI | `React` · `Three.js` · `Express` · `SQLite` |
+| [**velammal-smartcare-hospital-suite**](https://github.com/mentalistkarthesh/velammal-smartcare-hospital-suite) | Real-time SSE OP queue, Kotlin Android PWA &amp; Python pharmacy print-spool sync | `Node.js` · `Kotlin` · `Firebase` · `Python` |
+| [**leetcode-cohort-analyzer**](https://github.com/mentalistkarthesh/leetcode-cohort-analyzer) | Cohort coding analytics, `.xlsx` import/export &amp; serverless persistence | `React 19` · `TypeScript` · `Recharts` · `Netlify` |
 
 ---
 
@@ -68,15 +79,14 @@ print(base64.b64decode(b64).decode())  # CTF{M1ND_H4CK3R_26}
 
 <p align="center">
   <a href="https://github.com/mentalistkarthesh">
-    <img src="https://img.shields.io/badge/GitHub-mentalistkarthesh-050814?style=for-the-badge&logo=github&logoColor=00f5d4" alt="GitHub" />
+    <img src="./assets/btn-github.svg" alt="GitHub Profile" width="210" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-050814?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="210" />
   </a>
-  <a href="https://x.com/">
-    <img src="https://img.shields.io/badge/X-Follow-050814?style=for-the-badge&logo=x&logoColor=9b5de5" alt="X" />
-  </a>
+  &nbsp;
   <a href="mailto:mentalistkarthesh@users.noreply.github.com">
-    <img src="https://img.shields.io/badge/Email-Contact-050814?style=for-the-badge&logo=gmail&logoColor=a3e635" alt="Email" />
+    <img src="./assets/btn-email.svg" alt="Contact Email" width="210" />
   </a>
 </p>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" width="210" height="44">
+  <rect x="1.5" y="1.5" width="207" height="41" rx="8" fill="#050814" stroke="#a3e635" stroke-width="1.8" />
+  <rect x="15" y="14" width="18" height="14" rx="2" fill="none" stroke="#a3e635" stroke-width="2" />
+  <polyline points="15,15 24,22 33,15" fill="none" stroke="#a3e635" stroke-width="2" />
+  <text x="44" y="27" font-family="monospace" font-size="14" font-weight="bold" fill="#e2e8f0">
+    CONTACT / EMAIL
+  </text>
+</svg>

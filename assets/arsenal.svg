@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290">
+  <defs>
+    <linearGradient id="arsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#0b1122" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="286" rx="12" fill="url(#arsBg)" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Row 1: Offensive Security & Forensics -->
+  <text x="28" y="38" font-family="monospace" font-size="14" font-weight="bold" fill="#00f5d4" letter-spacing="1.5">
+    [01] OFFENSIVE SECURITY &amp; FORENSICS
+  </text>
+  <g font-family="monospace" font-size="13" font-weight="bold">
+    <rect x="28" y="52" width="120" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="88" y="73" text-anchor="middle" fill="#e2e8f0">Kali Linux</text>
+
+    <rect x="160" y="52" width="116" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="218" y="73" text-anchor="middle" fill="#e2e8f0">Wireshark</text>
+
+    <rect x="288" y="52" width="124" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="350" y="73" text-anchor="middle" fill="#e2e8f0">Burp Suite</text>
+
+    <rect x="424" y="52" width="90" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="469" y="73" text-anchor="middle" fill="#e2e8f0">Nmap</text>
+
+    <rect x="526" y="52" width="132" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="592" y="73" text-anchor="middle" fill="#e2e8f0">OWASP Top 10</text>
+
+    <rect x="670" y="52" width="124" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="732" y="73" text-anchor="middle" fill="#e2e8f0">SQLi / XSS</text>
+
+    <rect x="806" y="52" width="118" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="865" y="73" text-anchor="middle" fill="#e2e8f0">DVWA Labs</text>
+
+    <rect x="936" y="52" width="136" height="32" rx="6" fill="#071a26" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="1004" y="73" text-anchor="middle" fill="#e2e8f0">CTF Forensics</text>
+  </g>
+
+  <!-- Row 2: Full-Stack & 3D Web -->
+  <text x="28" y="124" font-family="monospace" font-size="14" font-weight="bold" fill="#c084fc" letter-spacing="1.5">
+    [02] FULL-STACK &amp; 3D WEB ENGINEERING
+  </text>
+  <g font-family="monospace" font-size="13" font-weight="bold">
+    <rect x="28" y="138" width="118" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="87" y="159" text-anchor="middle" fill="#e2e8f0">Next.js 16</text>
+
+    <rect x="158" y="138" width="106" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="211" y="159" text-anchor="middle" fill="#e2e8f0">React 19</text>
+
+    <rect x="276" y="138" width="120" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="336" y="159" text-anchor="middle" fill="#e2e8f0">TypeScript</text>
+
+    <rect x="408" y="138" width="142" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="479" y="159" text-anchor="middle" fill="#e2e8f0">Tailwind CSS</text>
+
+    <rect x="562" y="138" width="106" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="615" y="159" text-anchor="middle" fill="#e2e8f0">Three.js</text>
+
+    <rect x="680" y="138" width="104" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="732" y="159" text-anchor="middle" fill="#e2e8f0">Node.js</text>
+
+    <rect x="796" y="138" width="104" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="848" y="159" text-anchor="middle" fill="#e2e8f0">Express</text>
+
+    <rect x="912" y="138" width="96" height="32" rx="6" fill="#160c2b" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="960" y="159" text-anchor="middle" fill="#e2e8f0">Python</text>
+  </g>
+
+  <!-- Row 3: Databases, Cloud & Mobile -->
+  <text x="28" y="210" font-family="monospace" font-size="14" font-weight="bold" fill="#a3e635" letter-spacing="1.5">
+    [03] DATABASES, CLOUD &amp; MOBILE
+  </text>
+  <g font-family="monospace" font-size="13" font-weight="bold">
+    <rect x="28" y="224" width="130" height="32" rx="6" fill="#091d12" stroke="#a3e635" stroke-width="1.5" />
+    <text x="93" y="245" text-anchor="middle" fill="#e2e8f0">PostgreSQL</text>
+
+    <rect x="170" y="224" width="96" height="32" rx="6" fill="#091d12" stroke="#a3e635" stroke-width="1.5" />
+    <text x="218" y="245" text-anchor="middle" fill="#e2e8f0">SQLite</text>
+
+    <rect x="278" y="224" width="112" height="32" rx="6" fill="#091d12" stroke="#a3e635" stroke-width="1.5" />
+    <text x="334" y="245" text-anchor="middle" fill="#e2e8f0">Firebase</text>
+
+    <rect x="402" y="224" width="106" height="32" rx="6" fill="#091d12" stroke="#a3e635" stroke-width="1.5" />
+    <text x="455" y="245" text-anchor="middle" fill="#e2e8f0">Netlify</text>
+
+    <rect x="520" y="224" width="144" height="32" rx="6" fill="#091d12" stroke="#a3e635" stroke-width="1.5" />
+    <text x="592" y="245" text-anchor="middle" fill="#e2e8f0">Android Kotlin</text>
+
+    <rect x="676" y="224" width="100" height="32" rx="6" fill="#091d12" stroke="#a3e635" stroke-width="1.5" />
+    <text x="726" y="245" text-anchor="middle" fill="#e2e8f0">Vitest</text>
+
+    <rect x="788" y="224" width="126" height="32" rx="6" fill="#091d12" stroke="#a3e635" stroke-width="1.5" />
+    <text x="851" y="245" text-anchor="middle" fill="#e2e8f0">Git / GitHub</text>
+  </g>
+</svg>
