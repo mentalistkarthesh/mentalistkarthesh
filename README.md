@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Mentalist Karthesh — Cyber Security Researcher & Full-Stack Developer" width="100%" />
+  <img src="./assets/banner-animated.svg" alt="Mentalist Karthesh — Cyber Security Researcher & Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">

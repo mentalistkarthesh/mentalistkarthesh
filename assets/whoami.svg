@@ -44,6 +44,27 @@
 
   <text x="28" y="210" font-family="monospace" font-size="14" fill="#64748b">}</text>
 
+  <!-- Right-side Animated Cyber Telemetry Bars -->
+  <g transform="translate(880, 62)" font-family="monospace" font-size="11" fill="#94a3b8">
+    <text x="0" y="12" fill="#00f5d4">APPSEC_HARDENING</text>
+    <rect x="0" y="20" width="280" height="8" rx="4" fill="#1e293b" />
+    <rect x="0" y="20" width="250" height="8" rx="4" fill="#00f5d4">
+      <animate attributeName="width" values="180;265;240;265;180" dur="4s" repeatCount="indefinite" />
+    </rect>
+
+    <text x="0" y="54" fill="#c084fc">PACKET_INSPECTION</text>
+    <rect x="0" y="62" width="280" height="8" rx="4" fill="#1e293b" />
+    <rect x="0" y="62" width="230" height="8" rx="4" fill="#9b5de5">
+      <animate attributeName="width" values="160;250;210;250;160" dur="3.4s" repeatCount="indefinite" />
+    </rect>
+
+    <text x="0" y="96" fill="#a3e635">CTF_FLAG_HUNTING</text>
+    <rect x="0" y="104" width="280" height="8" rx="4" fill="#1e293b" />
+    <rect x="0" y="104" width="260" height="8" rx="4" fill="#a3e635">
+      <animate attributeName="width" values="200;275;230;275;200" dur="4.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
   <!-- Blinking Terminal Cursor on Bottom Prompt -->
   <text x="28" y="228" font-family="monospace" font-size="13" fill="#00f5d4">
     karthesh@vcet-cyse:~$
