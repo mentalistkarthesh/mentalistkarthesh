@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="p1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1428" />
+      <stop offset="100%" stop-color="#112242" />
+    </linearGradient>
+    <linearGradient id="p2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170d2e" />
+      <stop offset="100%" stop-color="#261447" />
+    </linearGradient>
+    <linearGradient id="p3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091b16" />
+      <stop offset="100%" stop-color="#102f25" />
+    </linearGradient>
+  </defs>
+
+  <g font-family="Segoe UI, Inter, system-ui, sans-serif">
+    <!-- Row 1: 2 Large Featured Security Cards -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.2s" repeatCount="indefinite" />
+      <rect x="4" y="6" width="584" height="142" rx="16" fill="url(#p1)" stroke="#00f5d4" stroke-width="1.8" />
+      <circle cx="34" cy="36" r="6" fill="#00f5d4">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite" />
+      </circle>
+      <text x="50" y="42" font-size="19" font-weight="800" fill="#f8fafc">VCET Certificate Vault</text>
+      <rect x="478" y="22" width="90" height="24" rx="12" fill="#00f5d4" fill-opacity="0.16" stroke="#00f5d4" stroke-width="1" />
+      <text x="523" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#00f5d4">APPSEC</text>
+      <text x="30" y="74" font-size="13.5" fill="#cbd5e1">PDF extraction, anti-forgery &amp; duplicate detection, and faculty audit logs.</text>
+      <text x="30" y="122" font-size="12.5" font-weight="700" fill="#38bdf8">Next.js 16  •  TypeScript  •  PGlite / Postgres  •  Vitest</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-4; 0,0; 0,-4" dur="4.2s" repeatCount="indefinite" />
+      <rect x="612" y="6" width="584" height="142" rx="16" fill="url(#p2)" stroke="#c084fc" stroke-width="1.8" />
+      <circle cx="642" cy="36" r="6" fill="#c084fc">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite" />
+      </circle>
+      <text x="658" y="42" font-size="19" font-weight="800" fill="#f8fafc">CodeArena Online Judge</text>
+      <rect x="1082" y="22" width="94" height="24" rx="12" fill="#c084fc" fill-opacity="0.16" stroke="#c084fc" stroke-width="1" />
+      <text x="1129" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#c084fc">ANTI-CHEAT</text>
+      <text x="638" y="74" font-size="13.5" fill="#cbd5e1">Proctored coding IDE with tab-switch monitor, paste-block &amp; hidden tests.</text>
+      <text x="638" y="122" font-size="12.5" font-weight="700" fill="#f472b6">React 19  •  Monaco Editor  •  Judge0  •  Firebase</text>
+    </g>
+
+    <!-- Row 2: 3 Compact Featured Cards -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3.8s" repeatCount="indefinite" />
+      <rect x="4" y="168" width="384" height="142" rx="16" fill="url(#p3)" stroke="#34d399" stroke-width="1.8" />
+      <circle cx="32" cy="198" r="5.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" />
+      </circle>
+      <text x="48" y="203" font-size="17" font-weight="800" fill="#f8fafc">Cyber Placement Portal</text>
+      <text x="28" y="236" font-size="13" fill="#cbd5e1">JWT httpOnly auth, rate-limiting &amp; 3D bloom UI.</text>
+      <text x="28" y="284" font-size="12" font-weight="700" fill="#34d399">React  •  Three.js  •  Express  •  SQLite</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,0; 0,-3" dur="4.0s" repeatCount="indefinite" />
+      <rect x="408" y="168" width="384" height="142" rx="16" fill="url(#p1)" stroke="#38bdf8" stroke-width="1.8" />
+      <circle cx="436" cy="198" r="5.5" fill="#38bdf8">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite" />
+      </circle>
+      <text x="452" y="203" font-size="17" font-weight="800" fill="#f8fafc">Velammal SmartCare</text>
+      <text x="432" y="236" font-size="13" fill="#cbd5e1">Hospital OP queue, TV board, Android PWA &amp; sync.</text>
+      <text x="432" y="284" font-size="12" font-weight="700" fill="#38bdf8">Node.js SSE  •  Kotlin  •  Firebase  •  Python</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.4s" repeatCount="indefinite" />
+      <rect x="812" y="168" width="384" height="142" rx="16" fill="url(#p2)" stroke="#fbbf24" stroke-width="1.8" />
+      <circle cx="840" cy="198" r="5.5" fill="#fbbf24">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.9s" repeatCount="indefinite" />
+      </circle>
+      <text x="856" y="203" font-size="17" font-weight="800" fill="#f8fafc">LeetCode Cohort Analyzer</text>
+      <text x="836" y="236" font-size="13" fill="#cbd5e1">Cohort analytics, Excel export &amp; Netlify Blobs.</text>
+      <text x="836" y="284" font-size="12" font-weight="700" fill="#fbbf24">React 19  •  TypeScript  •  Recharts  •  Netlify</text>
+    </g>
+  </g>
+</svg>
