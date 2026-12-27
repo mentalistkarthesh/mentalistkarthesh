@@ -14,7 +14,7 @@
     </linearGradient>
   </defs>
 
-  <g font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <g font-family="Trebuchet MS, Verdana, Arial, sans-serif">
     <!-- Row 1: 2 Large Featured Security Cards -->
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.2s" repeatCount="indefinite" />
@@ -22,7 +22,7 @@
       <circle cx="34" cy="36" r="6" fill="#00f5d4">
         <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite" />
       </circle>
-      <text x="50" y="42" font-size="19" font-weight="800" fill="#f8fafc">VCET Certificate Vault</text>
+      <text x="50" y="42" font-size="19" font-weight="bold" fill="#f8fafc">VCET Certificate Vault</text>
       <rect x="478" y="22" width="90" height="24" rx="12" fill="#00f5d4" fill-opacity="0.16" stroke="#00f5d4" stroke-width="1" />
       <text x="523" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#00f5d4">APPSEC</text>
       <text x="30" y="74" font-size="13.5" fill="#cbd5e1">PDF extraction, anti-forgery &amp; duplicate detection, and faculty audit logs.</text>

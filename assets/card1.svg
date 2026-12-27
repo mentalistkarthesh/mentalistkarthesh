@@ -4,6 +4,13 @@
       <stop offset="0%" stop-color="#09152b" />
       <stop offset="100%" stop-color="#0f2544" />
     </linearGradient>
+    <linearGradient id="c1title" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#00f5d4" />
+      <stop offset="100%" stop-color="#f8fafc" />
+      <animate attributeName="x1" values="0%;-100%;0%" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="200%;100%;200%" dur="4s" repeatCount="indefinite" />
+    </linearGradient>
     <linearGradient id="c1shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00f5d4" stop-opacity="0" />
       <stop offset="50%" stop-color="#00f5d4" stop-opacity="0.22" />
@@ -16,12 +23,10 @@
 
   <g clip-path="url(#c1clip)">
     <rect x="4" y="4" width="372" height="207" rx="16" fill="url(#c1grad)" />
-    <!-- Sweeping Shimmer Wave -->
     <rect x="-140" y="0" width="120" height="220" fill="url(#c1shimmer)" transform="skewX(-20)">
       <animate attributeName="x" values="-140;460;-140" dur="5s" repeatCount="indefinite" />
     </rect>
 
-    <!-- 3D Floating Shield Icon -->
     <g transform="translate(32, 26)">
       <animateTransform attributeName="transform" type="translate" values="32,26; 32,20; 32,26" dur="2.8s" repeatCount="indefinite" />
       <circle cx="24" cy="24" r="26" fill="#00f5d4" fill-opacity="0.12">
@@ -33,21 +38,20 @@
       <path d="M20 23 V19 A4 4 0 0 1 28 19 V23" fill="none" stroke="#00f5d4" stroke-width="2" />
     </g>
 
-    <g font-family="Segoe UI, Inter, system-ui, sans-serif">
-      <text x="98" y="48" font-size="19" font-weight="800" fill="#f8fafc">Cyber Security &amp; CTF</text>
-      <text x="98" y="70" font-size="13" font-weight="500" fill="#38bdf8">Offensive &amp; Defensive Security</text>
+    <g font-family="Trebuchet MS, Verdana, Arial, sans-serif">
+      <text x="98" y="48" font-size="19" font-weight="bold" fill="url(#c1title)">Cyber Security &amp; CTF</text>
+      <text x="98" y="70" font-size="13" font-weight="bold" fill="#38bdf8">Offensive &amp; Defensive Security</text>
 
-      <!-- Glossy Pill Items -->
       <rect x="24" y="96" width="332" height="32" rx="8" fill="#071224" stroke="#00f5d4" stroke-opacity="0.28" stroke-width="1" />
       <circle cx="42" cy="112" r="4" fill="#00f5d4" />
-      <text x="56" y="117" font-size="13" font-weight="600" fill="#e2e8f0">Web App Pentesting, SQLi, XSS &amp; Auth</text>
+      <text x="56" y="117" font-size="13" font-weight="bold" fill="#e2e8f0">Web App Pentesting, SQLi, XSS &amp; Auth</text>
 
       <rect x="24" y="136" width="332" height="32" rx="8" fill="#071224" stroke="#00f5d4" stroke-opacity="0.28" stroke-width="1" />
       <circle cx="42" cy="152" r="4" fill="#38bdf8" />
-      <text x="56" y="157" font-size="13" font-weight="600" fill="#e2e8f0">Wireshark Forensics &amp; Payload Analysis</text>
+      <text x="56" y="157" font-size="13" font-weight="bold" fill="#e2e8f0">Wireshark Forensics &amp; Payload Analysis</text>
 
-      <text x="26" y="193" font-size="11.5" font-weight="700" fill="#00f5d4">@mentalistkarthesh</text>
-      <text x="354" y="193" text-anchor="end" font-size="11.5" font-weight="700" fill="#64748b">SECURITY</text>
+      <text x="26" y="193" font-size="12" font-weight="bold" fill="#00f5d4">P. Gowtham</text>
+      <text x="354" y="193" text-anchor="end" font-size="11.5" font-weight="bold" fill="#64748b">SECURITY</text>
     </g>
   </g>
   <rect x="4" y="4" width="372" height="207" rx="16" fill="none" stroke="#00f5d4" stroke-width="2">

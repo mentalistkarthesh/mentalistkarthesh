@@ -22,11 +22,11 @@
     </rect>
 
     <!-- Section 1: Security & Offensive -->
-    <g font-family="Segoe UI, Inter, system-ui, sans-serif">
+    <g font-family="Trebuchet MS, Verdana, Arial, sans-serif">
       <circle cx="38" cy="38" r="6" fill="#00f5d4">
         <animate attributeName="r" values="5;7.5;5" dur="2s" repeatCount="indefinite" />
       </circle>
-      <text x="54" y="43" font-size="15" font-weight="800" fill="#00f5d4" letter-spacing="0.8">
+      <text x="54" y="43" font-size="15" font-weight="bold" fill="#00f5d4" letter-spacing="0.8">
         Cyber Security &amp; Offensive Toolkit
       </text>
 

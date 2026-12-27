@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="Mentalist Karthesh — Cyber Security Researcher & Full-Stack Developer" width="100%" />
+  <img src="./assets/banner.gif" alt="P. Gowtham — Cyber Security Researcher & Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/hero-intro.svg" alt="Karthesh — 3D Operator Profile" width="100%" />
+  <img src="./assets/hero-intro.svg" alt="P. Gowtham — 3D Operator Profile" width="100%" />
 </p>
 
 <p align="center">
