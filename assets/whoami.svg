@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
   <defs>
     <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060b16" />
@@ -6,7 +6,7 @@
     </linearGradient>
   </defs>
 
-  <rect x="2" y="2" width="1196" height="226" rx="12" fill="url(#termBg)" stroke="#1e293b" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="236" rx="12" fill="url(#termBg)" stroke="#1e293b" stroke-width="2" />
   <!-- Terminal Title Bar -->
   <path d="M 2 14 Q 2 2 14 2 L 1186 2 Q 1198 2 1198 14 L 1198 36 L 2 36 Z" fill="#0f172a" />
   <circle cx="24" cy="19" r="6" fill="#ef4444" />
@@ -16,25 +16,39 @@
     karthesh@vcet-cyse: ~/whoami.json
   </text>
 
+  <!-- Live Status Indicator -->
+  <circle cx="1105" cy="19" r="4.5" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="1116" y="23" font-family="monospace" font-size="11" fill="#22c55e">ONLINE</text>
+
   <!-- Terminal Prompt -->
   <text x="28" y="64" font-family="monospace" font-size="14" fill="#00f5d4">
     $ cat /etc/operator/profile.json
   </text>
 
-  <!-- JSON Content (Two Clean Columns) -->
-  <text x="28" y="94" font-family="monospace" font-size="14" fill="#64748b">{</text>
+  <!-- JSON Content -->
+  <text x="28" y="92" font-family="monospace" font-size="14" fill="#64748b">{</text>
 
-  <text x="48" y="118" font-family="monospace" font-size="14" fill="#9b5de5">"handle"</text>
-  <text x="165" y="118" font-family="monospace" font-size="14" fill="#cbd5e1">: "mentalistkarthesh",</text>
+  <text x="48" y="116" font-family="monospace" font-size="14" fill="#9b5de5">"handle"</text>
+  <text x="165" y="116" font-family="monospace" font-size="14" fill="#cbd5e1">: "mentalistkarthesh",</text>
 
-  <text x="48" y="144" font-family="monospace" font-size="14" fill="#9b5de5">"degree"</text>
-  <text x="165" y="144" font-family="monospace" font-size="14" fill="#cbd5e1">: "B.E. CSE (Cyber Security) — VCET",</text>
+  <text x="48" y="140" font-family="monospace" font-size="14" fill="#9b5de5">"degree"</text>
+  <text x="165" y="140" font-family="monospace" font-size="14" fill="#cbd5e1">: "B.E. CSE (Cyber Security) — VCET",</text>
 
-  <text x="48" y="170" font-family="monospace" font-size="14" fill="#9b5de5">"focus"</text>
-  <text x="165" y="170" font-family="monospace" font-size="14" fill="#00f5d4">: ["AppSec", "Web Pentesting", "Network Forensics", "Secure Full-Stack"],</text>
+  <text x="48" y="164" font-family="monospace" font-size="14" fill="#9b5de5">"focus"</text>
+  <text x="165" y="164" font-family="monospace" font-size="14" fill="#00f5d4">: ["AppSec", "Web Pentesting", "Network Forensics", "Secure Full-Stack"],</text>
 
-  <text x="48" y="196" font-family="monospace" font-size="14" fill="#9b5de5">"status"</text>
-  <text x="165" y="196" font-family="monospace" font-size="14" fill="#a3e635">: "Open to Cyber Security Internships, SOC Analyst &amp; SecDev Roles"</text>
+  <text x="48" y="188" font-family="monospace" font-size="14" fill="#9b5de5">"status"</text>
+  <text x="165" y="188" font-family="monospace" font-size="14" fill="#a3e635">: "Open to Cyber Security Internships, SOC Analyst &amp; SecDev Roles"</text>
 
-  <text x="28" y="216" font-family="monospace" font-size="14" fill="#64748b">}</text>
+  <text x="28" y="210" font-family="monospace" font-size="14" fill="#64748b">}</text>
+
+  <!-- Blinking Terminal Cursor on Bottom Prompt -->
+  <text x="28" y="228" font-family="monospace" font-size="13" fill="#00f5d4">
+    karthesh@vcet-cyse:~$
+  </text>
+  <rect x="205" y="216" width="9" height="14" fill="#00f5d4">
+    <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite" />
+  </rect>
 </svg>

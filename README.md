@@ -15,6 +15,10 @@
   <img src="./assets/whoami.svg" alt="Operator Profile Terminal" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/radar.svg" alt="Live SOC Telemetry Radar" width="100%" />
+</p>
+
 ---
 
 ### `>_` Core Domains

@@ -12,14 +12,19 @@
       </feMerge>
     </filter>
   </defs>
-  <rect x="2" y="2" width="376" height="186" rx="14" fill="url(#c2bg)" stroke="#9b5de5" stroke-width="2" />
+  <rect x="2" y="2" width="376" height="186" rx="14" fill="url(#c2bg)" stroke="#9b5de5" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite" />
+  </rect>
   <rect x="10" y="10" width="360" height="170" rx="10" fill="none" stroke="#9b5de5" stroke-opacity="0.18" stroke-width="1" />
 
-  <!-- 3D Cube + Code Vector Icon -->
+  <!-- Floating 3D Cube Vector Icon -->
   <g transform="translate(28, 30)" filter="url(#c2glow)">
-    <polygon points="22,4 40,14 40,34 22,44 4,34 4,14" fill="#9b5de5" fill-opacity="0.14" stroke="#9b5de5" stroke-width="2" />
-    <polyline points="4,14 22,24 40,14" fill="none" stroke="#9b5de5" stroke-width="2" />
-    <line x1="22" y1="24" x2="22" y2="44" stroke="#9b5de5" stroke-width="2" />
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.6s" repeatCount="indefinite" />
+      <polygon points="22,4 40,14 40,34 22,44 4,34 4,14" fill="#9b5de5" fill-opacity="0.14" stroke="#9b5de5" stroke-width="2" />
+      <polyline points="4,14 22,24 40,14" fill="none" stroke="#9b5de5" stroke-width="2" />
+      <line x1="22" y1="24" x2="22" y2="44" stroke="#9b5de5" stroke-width="2" />
+    </g>
   </g>
 
   <text x="88" y="54" font-family="monospace" font-size="18" font-weight="bold" fill="#c084fc">
@@ -41,6 +46,9 @@
   <text x="28" y="170" font-family="monospace" font-size="11" fill="#c084fc">
     @mentalistkarthesh
   </text>
+  <circle cx="268" cy="166" r="3" fill="#c084fc">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite" />
+  </circle>
   <text x="352" y="170" text-anchor="end" font-family="monospace" font-size="11" fill="#64748b">
     [02 // DEV]
   </text>

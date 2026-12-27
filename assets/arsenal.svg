@@ -7,6 +7,10 @@
   </defs>
 
   <rect x="2" y="2" width="1196" height="286" rx="12" fill="url(#arsBg)" stroke="#1e293b" stroke-width="2" />
+  <line x1="20" y1="4" x2="180" y2="4" stroke="#00f5d4" stroke-width="2.5">
+    <animate attributeName="x1" values="20;1000;20" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="x2" values="180;1160;180" dur="5s" repeatCount="indefinite" />
+  </line>
 
   <!-- Row 1: Offensive Security & Forensics -->
   <text x="28" y="38" font-family="monospace" font-size="14" font-weight="bold" fill="#00f5d4" letter-spacing="1.5">
