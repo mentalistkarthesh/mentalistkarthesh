@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="380" height="190">
+  <defs>
+    <linearGradient id="c3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071510" />
+      <stop offset="100%" stop-color="#0d261a" />
+    </linearGradient>
+    <filter id="c3glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="376" height="186" rx="14" fill="url(#c3bg)" stroke="#a3e635" stroke-width="2" />
+  <rect x="10" y="10" width="360" height="170" rx="10" fill="none" stroke="#a3e635" stroke-opacity="0.18" stroke-width="1" />
+
+  <!-- Eye / Perception Vector Icon -->
+  <g transform="translate(26, 32)" filter="url(#c3glow)">
+    <path d="M2 22 C10 8 34 8 42 22 C34 36 10 36 2 22 Z" fill="#a3e635" fill-opacity="0.12" stroke="#a3e635" stroke-width="2" />
+    <circle cx="22" cy="22" r="7" fill="none" stroke="#a3e635" stroke-width="2" />
+    <circle cx="22" cy="22" r="2.5" fill="#a3e635" />
+  </g>
+
+  <text x="88" y="54" font-family="monospace" font-size="18" font-weight="bold" fill="#a3e635">
+    Mentalism &amp; Code
+  </text>
+  <text x="88" y="76" font-family="monospace" font-size="12" fill="#94a3b8">
+    Perception, Logic &amp; Social Eng.
+  </text>
+
+  <line x1="28" y1="98" x2="352" y2="98" stroke="#a3e635" stroke-opacity="0.22" stroke-width="1" />
+
+  <text x="28" y="124" font-family="monospace" font-size="12" fill="#cbd5e1">
+    &gt; Pattern Recognition &amp; Deduction
+  </text>
+  <text x="28" y="144" font-family="monospace" font-size="12" fill="#cbd5e1">
+    &gt; Human-Factor Security Research
+  </text>
+
+  <text x="28" y="170" font-family="monospace" font-size="11" fill="#a3e635">
+    @mentalistkarthesh
+  </text>
+  <text x="352" y="170" text-anchor="end" font-family="monospace" font-size="11" fill="#64748b">
+    [03 // MIND]
+  </text>
+</svg>

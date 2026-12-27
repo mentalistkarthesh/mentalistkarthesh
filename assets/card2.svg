@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="380" height="190">
+  <defs>
+    <linearGradient id="c2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d081f" />
+      <stop offset="100%" stop-color="#190f36" />
+    </linearGradient>
+    <filter id="c2glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="376" height="186" rx="14" fill="url(#c2bg)" stroke="#9b5de5" stroke-width="2" />
+  <rect x="10" y="10" width="360" height="170" rx="10" fill="none" stroke="#9b5de5" stroke-opacity="0.18" stroke-width="1" />
+
+  <!-- 3D Cube + Code Vector Icon -->
+  <g transform="translate(28, 30)" filter="url(#c2glow)">
+    <polygon points="22,4 40,14 40,34 22,44 4,34 4,14" fill="#9b5de5" fill-opacity="0.14" stroke="#9b5de5" stroke-width="2" />
+    <polyline points="4,14 22,24 40,14" fill="none" stroke="#9b5de5" stroke-width="2" />
+    <line x1="22" y1="24" x2="22" y2="44" stroke="#9b5de5" stroke-width="2" />
+  </g>
+
+  <text x="88" y="54" font-family="monospace" font-size="18" font-weight="bold" fill="#c084fc">
+    3D Web &amp; Portals
+  </text>
+  <text x="88" y="76" font-family="monospace" font-size="12" fill="#94a3b8">
+    Next.js, React, Three.js &amp; Full-Stack
+  </text>
+
+  <line x1="28" y1="98" x2="352" y2="98" stroke="#9b5de5" stroke-opacity="0.22" stroke-width="1" />
+
+  <text x="28" y="124" font-family="monospace" font-size="12" fill="#cbd5e1">
+    &gt; Real-Time Dashboards &amp; Judges
+  </text>
+  <text x="28" y="144" font-family="monospace" font-size="12" fill="#cbd5e1">
+    &gt; Postgres, SQLite &amp; Serverless APIs
+  </text>
+
+  <text x="28" y="170" font-family="monospace" font-size="11" fill="#c084fc">
+    @mentalistkarthesh
+  </text>
+  <text x="352" y="170" text-anchor="end" font-family="monospace" font-size="11" fill="#64748b">
+    [02 // DEV]
+  </text>
+</svg>
