@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="84" height="84">
+  <circle cx="50" cy="50" r="46" fill="#0d1329" stroke="#1e293b" stroke-width="2" />
+  <circle cx="50" cy="50" r="38" fill="none" stroke="#a855f7" stroke-opacity="0.22" stroke-width="1.5" />
+  <circle cx="50" cy="50" r="38" fill="none" stroke="#a855f7" stroke-width="3.2" stroke-dasharray="48 192" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="270 50 50" to="630 50 50" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <!-- Terminal / Security Shield Icon -->
+  <rect x="29" y="33" width="42" height="34" rx="5" fill="#1e1b4b" stroke="#c084fc" stroke-width="2.2" />
+  <polyline points="37,45 45,51 37,57" fill="none" stroke="#00f5d4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="49" y1="57" x2="62" y2="57" stroke="#c084fc" stroke-width="2.8" stroke-linecap="round">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite" />
+  </line>
+</svg>

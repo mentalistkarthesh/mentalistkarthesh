@@ -87,14 +87,18 @@ print(base64.b64decode(b64).decode())  # CTF{M1ND_H4CK3R_26}
 
 <p align="center">
   <a href="https://github.com/mentalistkarthesh">
-    <img src="./assets/btn-github.svg" alt="GitHub Profile" width="210" />
+    <img src="./assets/btn-github.svg" alt="GitHub Profile" width="84" height="84" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/">
-    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="210" />
+    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="84" height="84" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:mentalistkarthesh@users.noreply.github.com">
-    <img src="./assets/btn-email.svg" alt="Contact Email" width="210" />
+    <img src="./assets/btn-email.svg" alt="Contact Email" width="84" height="84" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/mentalistkarthesh?tab=repositories">
+    <img src="./assets/btn-terminal.svg" alt="Security Repositories" width="84" height="84" />
   </a>
 </p>
