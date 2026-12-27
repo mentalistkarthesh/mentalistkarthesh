@@ -13,7 +13,7 @@
   <circle cx="44" cy="19" r="6" fill="#f59e0b" />
   <circle cx="64" cy="19" r="6" fill="#22c55e" />
   <text x="600" y="23" text-anchor="middle" font-family="monospace" font-size="13" fill="#94a3b8">
-    karthesh@vcet-cyse: ~/whoami.json
+    gowtham@vcet-cyse: ~/whoami.json
   </text>
 
   <!-- Live Status Indicator -->
@@ -30,8 +30,8 @@
   <!-- JSON Content -->
   <text x="28" y="92" font-family="monospace" font-size="14" fill="#64748b">{</text>
 
-  <text x="48" y="116" font-family="monospace" font-size="14" fill="#9b5de5">"handle"</text>
-  <text x="165" y="116" font-family="monospace" font-size="14" fill="#cbd5e1">: "mentalistkarthesh",</text>
+  <text x="48" y="116" font-family="monospace" font-size="14" fill="#9b5de5">"name"</text>
+  <text x="165" y="116" font-family="monospace" font-size="14" fill="#cbd5e1">: "P. Gowtham (Mentalist Gowtham)",</text>
 
   <text x="48" y="140" font-family="monospace" font-size="14" fill="#9b5de5">"degree"</text>
   <text x="165" y="140" font-family="monospace" font-size="14" fill="#cbd5e1">: "B.E. CSE (Cyber Security) — VCET",</text>
@@ -67,7 +67,7 @@
 
   <!-- Blinking Terminal Cursor on Bottom Prompt -->
   <text x="28" y="228" font-family="monospace" font-size="13" fill="#00f5d4">
-    karthesh@vcet-cyse:~$
+    gowtham@vcet-cyse:~$
   </text>
   <rect x="205" y="216" width="9" height="14" fill="#00f5d4">
     <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite" />

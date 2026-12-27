@@ -147,7 +147,7 @@
 
     <!-- Terminal Status Bar -->
     <text x="52" y="48" font-family="monospace" font-size="13" fill="#00f5d4" letter-spacing="2">
-      SYS.ONLINE // NODE: VCET-CYSE // @mentalistkarthesh
+      SYS.ONLINE // NODE: VCET-CYSE // P. GOWTHAM
     </text>
     <circle cx="1135" cy="43" r="5" fill="#00f5d4" filter="url(#glowSoft)">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" />
@@ -158,7 +158,7 @@
 
     <!-- Main Neon Title & Subtitle -->
     <text x="600" y="165" text-anchor="middle" font-family="monospace" font-size="58" font-weight="bold" fill="url(#neonText)" letter-spacing="6" filter="url(#glowCyan)">
-      MENTALIST KARTHESH
+      P. GOWTHAM
     </text>
     <text x="600" y="210" text-anchor="middle" font-family="monospace" font-size="19" fill="#cbd5e1" letter-spacing="3">
       CYBER SECURITY RESEARCHER  |  FULL-STACK DEVELOPER  |  MENTALIST
