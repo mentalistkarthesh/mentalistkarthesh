@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Mentalist Karthesh — Cyber Security Researcher & Full-Stack Developer" width="100%" />
+  <img src="./assets/banner.png" alt="Mentalist Karthesh — Cyber Security Researcher & Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -52,6 +52,10 @@
 ---
 
 ### `>_` Hidden Mini-CTF Challenge
+
+<p align="center">
+  <img src="./assets/ctf-ticket.svg" alt="MIND HACKER — 02 Stages CTF Ticket" width="100%" />
+</p>
 
 Can you decode the intercepted transmission? **(2 Stages: Binary → ASCII → Base64 → Flag)**
 
